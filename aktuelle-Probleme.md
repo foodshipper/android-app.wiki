@@ -1,2 +1,2 @@
-erster Start ohne internet -> kritisch
+erster Start ohne internet -> kritisch \n
 ganzer gruppenprozess -> undurchsichtig / ungetestet
